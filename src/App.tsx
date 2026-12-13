@@ -11,7 +11,7 @@ import MetricsPanel from "./components/MetricsPanel";
 import DatasetViewer from "./components/DatasetViewer";
 import { Sparkles, Terminal, AlertTriangle, ArrowRight, Github, RefreshCw, Layers, Save, FolderOpen, Trash2 } from "lucide-react";
 import { saveItems, loadItems, saveSummary, loadSummary, saveConfig, loadConfig, saveNamedDataset, loadAllDatasets, deleteNamedDataset, clearCurrentSession, SavedDataset } from "./utils/persistence";
-import { computeAllScores } from "./utils/index";
+import { computeAllScores } from "./utils/quality";
 
 export default function App() {
   const defaultConfig: DatasetGenerationConfig = {

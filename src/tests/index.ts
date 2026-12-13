@@ -177,32 +177,32 @@ describe('Memoizer', () => {
       const schema = getSchemaForFormat('alpaca');
       assert.strictEqual(schema.type, 'OBJECT');
       assert(schema.properties.items.type, 'ARRAY');
-      assert('instruction' in schema.properties.items.items.properties);
-      assert('input' in schema.properties.items.items.properties);
-      assert('output' in schema.properties.items.items.properties);
+      assert('instruction' in schema.properties.items.items.properties.alpaca.properties);
+      assert('input' in schema.properties.items.items.properties.alpaca.properties);
+      assert('output' in schema.properties.items.items.properties.alpaca.properties);
     });
     
     it('should return a valid schema for sharegpt format', () => {
       const schema = getSchemaForFormat('sharegpt');
       assert.strictEqual(schema.type, 'OBJECT');
       assert(schema.properties.items.type, 'ARRAY');
-      assert('messages' in schema.properties.items.items.properties);
+      assert('messages' in schema.properties.items.items.properties.sharegpt.properties);
     });
     
     it('should return a valid schema for qa format', () => {
       const schema = getSchemaForFormat('qa');
       assert.strictEqual(schema.type, 'OBJECT');
       assert(schema.properties.items.type, 'ARRAY');
-      assert('question' in schema.properties.items.items.properties);
-      assert('answer' in schema.properties.items.items.properties);
+      assert('question' in schema.properties.items.items.properties.qa.properties);
+      assert('answer' in schema.properties.items.items.properties.qa.properties);
     });
     
     it('should return a valid schema for raw format', () => {
       const schema = getSchemaForFormat('raw');
       assert.strictEqual(schema.type, 'OBJECT');
       assert(schema.properties.items.type, 'ARRAY');
-      assert('title' in schema.properties.items.items.properties);
-      assert('text' in schema.properties.items.items.properties);
+      assert('title' in schema.properties.items.items.properties.raw.properties);
+      assert('text' in schema.properties.items.items.properties.raw.properties);
     });
     
     it('should return a default schema for unknown format', () => {
